@@ -1,0 +1,1 @@
+# dimas-qr-generator
